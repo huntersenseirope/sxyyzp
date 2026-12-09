@@ -1,0 +1,80 @@
+{
+  "name": "@elizaos/plugin-sperax",
+  "version": "1.0.0",
+  "description": "Sperax DeFi plugin for ElizaOS - USDs stablecoin, SPA governance, and yield farming on Arbitrum",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --clean && tsc -p tsconfig.build.json",
+    "dev": "tsup src/index.ts --format esm --watch",
+    "lint": "eslint src --ext .ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "elizaos test --type e2e",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "keywords": [
+    "elizaos",
+    "plugin",
+    "sperax",
+    "usds",
+    "spa",
+    "stablecoin",
+    "defi",
+    "arbitrum",
+    "yield",
+    "web3"
+  ],
+  "author": "Sperax Community",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/elizaos-plugins/plugin-sperax"
+  },
+  "dependencies": {
+    "viem": "^2.21.0",
+    "zod": "^4.6.7"
+  },
+  "peerDependencies": {
+    "@elizaos/core": "^1.0.0 || ^2.0.0"
+  },
+  "devDependencies": {
+    "@elizaos/core": "^2.0.5",
+    "@types/node": "^26.6.11",
+    "tsup": "^9.0.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "agentConfig": {
+    "pluginType": "elizaos:plugin:1.0.0",
+    "pluginParameters": {
+      "ARBITRUM_RPC_URL": {
+        "type": "string",
+        "description": "Arbitrum One RPC endpoint URL",
+        "required": false,
+        "default": "https://arb1.arbitrum.io/rpc"
+      },
+      "SPERAX_PRIVATE_KEY": {
+        "type": "string",
+        "description": "Private key for signing Sperax transactions (optional, for write operations)",
+        "required": false,
+        "secret": true
+      }
+    }
+  },
+  "overrides": {
+    "glob": "^14.0.7",
+    "minimatch": "^11.0.10"
+  }
+}

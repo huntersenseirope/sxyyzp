@@ -1,0 +1,19 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# plugin-sperax
+
+> Crypto plugin for ElizaOS Plugin Registry
+
+## Overview
+
+plugin-sperax is an open-source project by nirholas. Crypto plugin for ElizaOS Plugin Registry
+
+## Repository
+
+- URL: https://github.com/Sperax/eliza-plugin-sperax
+- Language: TypeScript
+- License: MIT
+- Author: Sperax
+
+## Contributing
+
+Contributions are welcome. See CONTRIBUTING.md for guidelines.

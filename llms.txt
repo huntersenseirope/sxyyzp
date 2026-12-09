@@ -1,0 +1,10 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# plugin-sperax
+
+> Crypto plugin for ElizaOS Plugin Registry
+
+## Links
+
+- Repository: https://github.com/Sperax/eliza-plugin-sperax
+- Author: https://github.com/Sperax
+- Full documentation: https://raw.githubusercontent.com/Sperax/eliza-plugin-sperax/main/llms-full.txt
